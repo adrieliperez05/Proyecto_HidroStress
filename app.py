@@ -220,6 +220,7 @@ def render_header():
             <div class="brand-area">
                 {logo_html}
                 <div>
+                    <div style="margin-top:40px;"</div>
                     <div class="brand-title">HidroStress</div>
                     <div class="brand-subtitle">Sistema geoespacial para el monitoreo de estrés hídrico en la Riviera Pacífica de Panamá (Panamá Oeste y Coclé)</div>
                 </div>
@@ -274,7 +275,7 @@ def render_info_module():
     st.markdown("## Sección informativa")
     st.caption("Información sobre HidroStress")
 
-    tab1, tab2, tab3 = st.tabs(["Conceptos Importantes", "Glosario de índices", "Integrantes"])
+    tab1, tab2, tab3 = st.tabs(["Conceptos Importantes", "Glosario de índices", "ODS"])
 
     with tab1:
         st.markdown(
@@ -392,7 +393,7 @@ st.markdown(
             margin-right: auto;
             width: 100%;
         }
-        #MainMenu, footer, header {visibility: hidden;}
+        #MainMenu, footer, header {visibility: visible;}
 
         .top-header {
             width: 100%;
