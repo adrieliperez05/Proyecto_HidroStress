@@ -1,0 +1,62 @@
+app:
+  title: "HidroCosta Pacífico Panamá"
+  subtitle: "Sistema geoespacial para el monitoreo de estrés hídrico en la Riviera Pacífica de Panamá (Panamá Oeste y Coclé)"
+  default_buffer_m: 3000
+  default_start_date: "2024-01-01"
+  default_end_date: "2024-12-31"
+
+risk_weights:
+  ndvi_score: 0.35
+  precip_score: 0.30
+  ndmi_score: 0.20
+  lst_score: 0.15
+
+thresholds:
+  ndvi_min: 0.20
+  ndmi_min: 0.10
+  lst_high_c: 35
+  precip_low_ratio: 0.60
+  risk_low_min: 70
+  risk_medium_min: 40
+
+sites:
+  - name: "Playa Coronado"
+    province: "Panamá Oeste"
+    lat: 8.534
+    lon: -79.885
+    notes: "Alta presión residencial y turística; vegetación litoral bajo presión."
+  - name: "Punta Chame"
+    province: "Panamá Oeste"
+    lat: 8.633
+    lon: -79.713
+    notes: "Manglares, avifauna costera y turismo de viento."
+  - name: "San Carlos"
+    province: "Panamá Oeste"
+    lat: 8.474
+    lon: -79.947
+    notes: "Comunidad costera y río San Carlos."
+  - name: "Punta Barco / Chame"
+    province: "Panamá Oeste"
+    lat: 8.599
+    lon: -79.864
+    notes: "Biodiversidad marina y zonas residenciales."
+  - name: "Santa Clara"
+    province: "Coclé"
+    lat: 8.374
+    lon: -80.111
+    notes: "Bosque litoral, turismo consolidado y pozos."
+  - name: "Farallón / Playa Blanca"
+    province: "Coclé"
+    lat: 8.354
+    lon: -80.142
+    notes: "Zona hotelera con vegetación costera fragmentada."
+  - name: "Río Hato"
+    province: "Coclé"
+    lat: 8.383
+    lon: -80.167
+    notes: "Agroecosistemas costeros y transición húmeda-seca."
+  - name: "Antón y alrededores"
+    province: "Coclé"
+    lat: 8.397
+    lon: -80.264
+    notes: "Humedales interiores, río Grande y agricultura."
