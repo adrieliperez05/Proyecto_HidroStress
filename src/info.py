@@ -9,9 +9,9 @@ GLOSSARY = {
 }
 
 INTEGRANTES = {
-    "Guevara Gabriela": "holaasaaaaaaaaaaaaa",
-    "Pérez Adriel": "8-1005-662",
-    "Hinostroza Jonathan": "8-1005-662",
-    "Suárez Rubén": "8-1005-662",
+    "ODS 6 (Agua limpia y saneamiento)": "El sistema aporta información para la gestión preventiva de los recursos hídricos costeros, en línea con las metas del Plan Nacional de Seguridad Hídrica 2015-2050 de Panamá.",
+    "ODS 13 (Acción por el clima)": "Al monitorear anomalías de vegetación, humedad y temperatura asociadas a eventos como El Niño, la plataforma contribuye a fortalecer la capacidad de adaptación climática de las comunidades costeras.",
+    "ODS 14 (Vida submarina) y ODS 15 (Vida de ecosistemas terrestres)": "El seguimiento de manglares y humedales apoya la conservación de estos ecosistemas, clave para la pesca artesanal y la protección costera.",
+    "ODS 11 (Ciudades y comunidades sostenibles": "Al hacer visibles los efectos del desarrollo inmobiliario sobre la vegetación y el agua, la herramienta puede orientar un crecimiento urbano y turístico más ordenado en la Rivera Pacífica.",
 }
 
